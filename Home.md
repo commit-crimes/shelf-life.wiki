@@ -1,0 +1,91 @@
+## Code Review Process Guidelines : 
+* Function-specific comments
+* Sensical Variable Names (variable names) using camel case
+* Clean git comments 
+* Overall comment 
+* Major and minor issues 
+* Future Improvements
+
+## **Pull Request Standard :**
+Each person’s assigned reviewer (weekly alternation) 
+### S1
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-f5514823-7fff-fd41-11e6-9912697f1f70"><div dir="ltr" style="margin-left:36pt;" align="left">
+Paul | Alejandro
+-- | --
+Alex | Paul
+Mateus | Alex
+Kevin | Mateus
+Robin | Kevin
+Ricardo | Robin
+Alejandro | Ricardo
+
+</div></b>
+
+### S2
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-fcde7030-7fff-314d-fe81-ed2a7cee8aa8"><div dir="ltr" style="margin-left:36pt;" align="left">
+Paul | Ricardo
+-- | --
+Alex | Alejandro
+Mateus | Paul
+Kevin | Alex
+Robin | Mateus
+Ricardo | Kevin
+Alejandro | Robin
+
+</div></b>
+
+
+## Branch Naming Convention : 
+feature/feature-name, bugfix/issue-number
+
+## Stand Up Meeting Frequency & Location : 
+Mondays		11:00 
+Wednesdays 	13:00
+Fridays		10:00
+
+## Scrum Master Rotation:
+Interpersonal relations and keep a good relation in the team.
+
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-5d831c2c-7fff-708a-ae4a-db6ce8185495"><div dir="ltr" style="margin-left:0pt;" align="left">
+S1 | Paul
+-- | --
+S2 | Alex
+S3 | Alejandro
+S4 | Ricardo
+S5 | Robin
+S6 | Kevin
+S7 | Mateus
+S8 | Paul
+S9 | Alex
+S10 | Alejandro
+S11 | Ricardo
+
+</div></b>
+
+## Product Owner Rotation:
+Role : Push people to work and organize tasks around on the scrum board.
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-d94ddcc8-7fff-ddb5-9b66-24fbe1af6aec"><div dir="ltr" style="margin-left:0pt;" align="left">
+S1 | Mateus
+-- | --
+S2 | Kevin
+S3 | Robin
+S4 | Ricardo
+S5 | Alejandro
+S6 | Alex
+S7 | Paul
+S8 | Mateus
+S9 | Kevin
+S10 | Robin
+S11 | Ricardo
+
+</div></b>
+
+## Coach meetings notes
+* Scrum Master has to show main branch
+* Scrum Master has to go through the project kollabe and explain how issues were addressed
+
+
+## 3 Milestones (email w/ information sent over the wk) :
+### * Milestone 1
+### * Milestone 2 
+### * Milestone 3

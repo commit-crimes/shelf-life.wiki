@@ -80,6 +80,12 @@ S11 | Ricardo
 
 </div></b>
 
+## TestTags for UI components Guidelines :
+* Camel case 
+* One word
+* Format its name as “ScreenNameComponent” (example: “AddFoodItemExpiryDate”)
+
+
 ## Coach meetings notes
 * Scrum Master has to show main branch
 * Scrum Master has to go through the project kollabe and explain how issues were addressed

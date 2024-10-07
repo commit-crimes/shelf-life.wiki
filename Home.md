@@ -9,9 +9,10 @@
 ## **Pull Request Standard :**
 Each person’s assigned reviewer (weekly alternation) 
 ### S1
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-64e9b172-7fff-593c-2d14-472b1a584689"><div dir="ltr" style="margin-left:36pt;" align="left">
-Paul | Alejandro | Ricardo
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-2e36542d-7fff-9a87-66d9-e3f8efbb54b4"><div dir="ltr" style="margin-left:36pt;" align="left">
+Reviewee | Reviewer | Reviewer
 -- | -- | --
+Paul | Alejandro | Ricardo
 Alex | Paul | Alejandro
 Mateus | Alex | Paul
 Kevin | Mateus | Alex
@@ -22,9 +23,10 @@ Alejandro | Ricardo | Robin
 </div></b>
 
 ### S2
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-6454ce37-7fff-05cf-9cff-0367983d87a3"><div dir="ltr" style="margin-left:36pt;" align="left">
-Alex | Alejandro | Paul
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-f774b577-7fff-cb68-fc68-9b0fe314aa0f"><div dir="ltr" style="margin-left:36pt;" align="left">
+Reviewee | Reviewer | Reviewer
 -- | -- | --
+Alex | Alejandro | Paul
 Mateus | Paul | Alex
 Kevin | Alex | Mateus
 Robin | Mateus | Kevin
@@ -33,7 +35,6 @@ Alejandro | Robin | Ricardo
 Paul | Ricardo | Alejandro
 
 </div></b>
-
 
 ## Branch Naming Convention : 
 feature/feature-name, bugfix/issue-number

@@ -22,15 +22,15 @@ Alejandro | Ricardo | Robin
 </div></b>
 
 ### S2
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-eaa73905-7fff-96dc-6fc4-c2119d54cc78"><div dir="ltr" style="margin-left:36pt;" align="left">
-Alex | Alejandro | Alejandro
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-6454ce37-7fff-05cf-9cff-0367983d87a3"><div dir="ltr" style="margin-left:36pt;" align="left">
+Alex | Alejandro | Paul
 -- | -- | --
-Mateus | Paul | Paul
-Kevin | Alex | Alex
-Robin | Mateus | Mateus
-Ricardo | Kevin | Kevin
-Alejandro | Robin | Robin
-Paul | Ricardo | Ricardo
+Mateus | Paul | Alex
+Kevin | Alex | Mateus
+Robin | Mateus | Kevin
+Ricardo | Kevin | Robin
+Alejandro | Robin | Ricardo
+Paul | Ricardo | Alejandro
 
 </div></b>
 

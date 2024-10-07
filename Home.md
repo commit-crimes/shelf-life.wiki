@@ -9,28 +9,28 @@
 ## **Pull Request Standard :**
 Each person’s assigned reviewer (weekly alternation) 
 ### S1
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-f5514823-7fff-fd41-11e6-9912697f1f70"><div dir="ltr" style="margin-left:36pt;" align="left">
-Paul | Alejandro
--- | --
-Alex | Paul
-Mateus | Alex
-Kevin | Mateus
-Robin | Kevin
-Ricardo | Robin
-Alejandro | Ricardo
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-64e9b172-7fff-593c-2d14-472b1a584689"><div dir="ltr" style="margin-left:36pt;" align="left">
+Paul | Alejandro | Ricardo
+-- | -- | --
+Alex | Paul | Alejandro
+Mateus | Alex | Paul
+Kevin | Mateus | Alex
+Robin | Kevin | Mateus
+Ricardo | Robin | Kevin
+Alejandro | Ricardo | Robin
 
 </div></b>
 
 ### S2
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-fcde7030-7fff-314d-fe81-ed2a7cee8aa8"><div dir="ltr" style="margin-left:36pt;" align="left">
-Paul | Ricardo
--- | --
-Alex | Alejandro
-Mateus | Paul
-Kevin | Alex
-Robin | Mateus
-Ricardo | Kevin
-Alejandro | Robin
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-eaa73905-7fff-96dc-6fc4-c2119d54cc78"><div dir="ltr" style="margin-left:36pt;" align="left">
+Alex | Alejandro | Alejandro
+-- | -- | --
+Mateus | Paul | Paul
+Kevin | Alex | Alex
+Robin | Mateus | Mateus
+Ricardo | Kevin | Kevin
+Alejandro | Robin | Robin
+Paul | Ricardo | Ricardo
 
 </div></b>
 

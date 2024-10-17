@@ -108,6 +108,8 @@ S11 | Ricardo
 
 ## 3 Milestones (email w/ information sent over the wk) :
 ### Milestone 1
+#### Personal retrospective
+- Robin Herberich : https://docs.google.com/spreadsheets/d/1ARoHPier5CpVHbiG3WaT2rXwIe-aCQBAM5u_oRXLocA/edit?usp=sharing
 ### Milestone 2 
 ### Milestone 3
 

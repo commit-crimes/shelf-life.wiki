@@ -117,6 +117,7 @@ S11 | Ricardo
 - Kevin Yang Zhang: https://docs.google.com/spreadsheets/d/1wOTEpQSqbaCXRHDRiuIwl67jmmEZOICw-nsPDcHJN8o/edit?gid=1502273491#gid=1502273491
 - Alexandre Bourgoin: https://docs.google.com/spreadsheets/d/1ZLK8CwMV-crc0nBuHbaMXMoOq9hSEUwQ_wELW0G1ZOg/edit?usp=sharing
 - Ricardo Perello Mas: https://docs.google.com/spreadsheets/d/1H9jkAOA16xmzxONsP5n4Nl5kTUMVLSyc2bgecv40Ixs/edit?usp=sharing
+- Alejandro Meredith Romero: https://docs.google.com/spreadsheets/d/1WUJ21FPM3bWt0KnjNxnqGlTeH4PIi_leDc7tCK2dfrI/edit?gid=1879341638#gid=1879341638
 ### Milestone 2 
 ### Milestone 3
 

@@ -114,6 +114,7 @@ S11 | Ricardo
 - Robin Herberich: https://docs.google.com/spreadsheets/d/1ARoHPier5CpVHbiG3WaT2rXwIe-aCQBAM5u_oRXLocA/edit?usp=sharing
 - Mateus Vital Nabholz: https://docs.google.com/spreadsheets/d/1sv5VkbKwYyCYSVpsx9spyiUiivtq2XMRKiM8TuKTlyw/edit?usp=sharing
 - Paul Louis Robert Quesnot : https://docs.google.com/spreadsheets/d/1094_SK7-KRyephN683TpPeE7s7DO_gFn5It48rI4jng/edit?gid=1879341638#gid=1879341638
+- Kevin Yang Zhang: https://docs.google.com/spreadsheets/d/1wOTEpQSqbaCXRHDRiuIwl67jmmEZOICw-nsPDcHJN8o/edit?gid=1502273491#gid=1502273491
 
 ### Milestone 2 
 ### Milestone 3

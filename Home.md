@@ -108,8 +108,11 @@ S11 | Ricardo
 
 ## 3 Milestones (email w/ information sent over the wk) :
 ### Milestone 1
+#### Stand-Up Minutes: https://docs.google.com/spreadsheets/d/18YvkoCJspsIxQ5-G66ltyhTTZsJAQiF1h9PdHqk_CyQ/edit?usp=sharing
+#### Team Retrospective: https://docs.google.com/spreadsheets/d/1mW-e6UOw1bEw6MQPCf294cT8WwfMWOr3ZHcXyPEOE1w/edit?usp=sharing
 #### Personal retrospective
-- Robin Herberich : https://docs.google.com/spreadsheets/d/1ARoHPier5CpVHbiG3WaT2rXwIe-aCQBAM5u_oRXLocA/edit?usp=sharing
+- Robin Herberich: https://docs.google.com/spreadsheets/d/1ARoHPier5CpVHbiG3WaT2rXwIe-aCQBAM5u_oRXLocA/edit?usp=sharing
+- Mateus Vital Nabholz: https://docs.google.com/spreadsheets/d/1sv5VkbKwYyCYSVpsx9spyiUiivtq2XMRKiM8TuKTlyw/edit?usp=sharing
 ### Milestone 2 
 ### Milestone 3
 

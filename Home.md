@@ -119,6 +119,8 @@ S11 | Ricardo
 - Ricardo Perello Mas: https://docs.google.com/spreadsheets/d/1H9jkAOA16xmzxONsP5n4Nl5kTUMVLSyc2bgecv40Ixs/edit?usp=sharing
 - Alejandro Meredith Romero: https://docs.google.com/spreadsheets/d/1WUJ21FPM3bWt0KnjNxnqGlTeH4PIi_leDc7tCK2dfrI/edit?gid=1879341638#gid=1879341638
 
+Note : For apk creation and release there is now a release_apk script on the repo that can be called by anyone. There is also a github workflow that can be called to create on directly on the repo.
+
 #### Figma
 https://www.figma.com/design/05FWkNY6XZhuBZN2ADIumq/Shelf-Life?version-id=6876781832&node-id=0-1&node-type=canvas&t=jqTjvWz6JehEQ3Fg-0
 ### Milestone 2 

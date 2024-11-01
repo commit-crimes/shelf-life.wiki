@@ -24,8 +24,38 @@ Quick meeting, only half the members present
 - We discussed the progress made before the meeting and objectives for this week
 
 ### Current State : 
->  - Kevin finished some tests from M+ (PR still needs to be accepted)
+>  - Kevin finished some tests from M1 (PR still needs to be accepted)
 >  - Ricardo, Paul & Alejandro attempted to add the sonarCloud, but did not succeed. Thankfully Robin was able to finish the job.
 >  - Alex added the OpenAi API for the recipes. Some changes still need to be done, but the basics are there and the rest of the team can build upon it. (PR still needs to be accepted)
 
 There will be more on Wednesday
+
+## Team meeting 30th October 2024 16:00 - 16:15 ~ Scrum Master Alejandro
+
+### Discussion:
+- We discussed what was completed between Monday and Wednesday
+
+### Current State:
+> - Alex completed the OpenAi API 
+> - Kevin's end-to-end tests where finished (still needs to be accepted)
+> - Mateus and Alex discussed the current state of the new API
+> - Alejandro fixed a bug with the logIn and fixed the bottomBarNavigation 
+
+
+Mateus and Alex discussed the current state of the new API 
+
+## Team meeting 1th November 2024 10:15 - 11h ~ Scrum Master Alejandro
+
+### Discussion: 
+-We discussed what was completed at the end of the week
+
+### Current State:
+> - Alex finished and pushed the OpenAI API and added test, modified the ViewModel
+> - Alex started started the edamam API
+> - Kevin is developing the individual food screen
+> - Robin fixed bugs and updated libraries
+> - Paul refactored the foodItems cards
+> - Mateus changed the text block for the dates in the scanner, and the error handling
+> - Ricardo added the Pop up for the scanner
+> - Alejandro updated the Recipes Screens to be more compatible with the ViewModel
+> - Alejandro detected a bug with the sonarCloud

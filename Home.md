@@ -50,6 +50,20 @@ Alex| Ricardo | Alejandro
 
 </div></b>
 
+### S4
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-f774b577-7fff-cb68-fc68-9b0fe314aa0f"><div dir="ltr" style="margin-left:36pt;" align="left">
+Reviewee | Reviewer | Reviewer
+-- | -- | --
+Mateus| Ricardo | Alejandro
+Kevin| Alejandro | Paul
+Robin| Paul | Alex
+Ricardo| Alex | Mateus
+Alejandro| Mateus | Kevin
+Paul| Kevin | Robin
+Alex| Robin | Ricardo
+
+</div></b>
+
 ## Branch Naming Convention : 
 feature/feature-name, bugfix/issue-number
 

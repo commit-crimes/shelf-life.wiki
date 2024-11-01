@@ -84,8 +84,8 @@ S1 | Mateus
 -- | --
 S2 | Kevin
 S3 | Robin
-S4 | Ricardo
-S5 | Alejandro
+S4 | Alejandro
+S5 | Ricardo
 S6 | Alex
 S7 | Paul
 S8 | Mateus

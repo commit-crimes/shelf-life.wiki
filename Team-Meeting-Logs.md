@@ -59,3 +59,16 @@ Mateus and Alex discussed the current state of the new API
 > - Ricardo added the Pop up for the scanner
 > - Alejandro updated the Recipes Screens to be more compatible with the ViewModel
 > - Alejandro detected a bug with the sonarCloud
+
+## Team Meeting 4th November @ 11:00 - 11:15 ~ Scrum Master Ricardo
+
+### Discussion:
+- We discussed what was completed last week and we planned our tasks for before our midterms
+
+### Current State:
+> - Nothing relevant done over the weekend
+> - Paul and Robbin are starting the shared household screens.
+> - Kevin will take over that in next sprint.
+> - Kevin is making end 2 end tests.
+> - Ricardo and Mateus are making tests for the new scanner
+> - Alex is finishing the Open Ai + edamame APIs.

@@ -72,3 +72,14 @@ Mateus and Alex discussed the current state of the new API
 > - Kevin is making end 2 end tests.
 > - Ricardo and Mateus are making tests for the new scanner
 > - Alex is finishing the Open Ai + edamame APIs.
+
+## Team Meeting 8th November @ 10:00 - 10:45 ~ Scrum Master Ricardo
+
+### Current State:
+> - Kevin did the individual food item screens.
+> - Alejandro did the add recipe screen but couldn't finish before the meeting so hasn't pushed to main.
+> - Alex did the image fetching from the Open food facts api and wrote tests food items food facts and models.
+> - Robin refactored the logic of the households, no duplicate households.
+> - Paul refactored the logic of the households so multiple people can be in one household.
+> - Ricardo added more UI to the scanner, now there's a modal bottom sheet that expands, couldn't push to main because tests werent ready.
+> - Mateus added the tests for the new UI but didnt finish.

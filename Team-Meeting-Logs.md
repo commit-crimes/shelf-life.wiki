@@ -83,3 +83,14 @@ Mateus and Alex discussed the current state of the new API
 > - Paul refactored the logic of the households so multiple people can be in one household.
 > - Ricardo added more UI to the scanner, now there's a modal bottom sheet that expands, couldn't push to main because tests werent ready.
 > - Mateus added the tests for the new UI but didnt finish.
+
+## Team Meeting 11th November @ 11:00 - 11:15 ~ Scrum Master Robin
+
+### Current State:
+> - Kevin is finishing tests and adding an edit screen for individual food items.
+> - Alejandro finished add recipe screen with error management and tests, will start working on the figma.
+> - Alex will do profile screen related improvements.
+> - Robin started work on wireframe.
+> - Paul will start working on household logic.
+> - Ricardo will start his tasks shortly.
+> - Mateus was absent.

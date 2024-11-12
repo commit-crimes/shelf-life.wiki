@@ -156,6 +156,8 @@ For apk creation and release there is now a release_apk script on the repo that 
 #### Figma
 https://www.figma.com/design/05FWkNY6XZhuBZN2ADIumq/Shelf-Life?version-id=6876781832&node-id=0-1&node-type=canvas&t=jqTjvWz6JehEQ3Fg-0
 ### Milestone 2 
+#### Personal retrospective
+- Robin Herberich: https://docs.google.com/spreadsheets/d/1cUE8q0P14f8o_9Mg5BlAr8RzbDveHA6ranlp5t2jNjw/edit?usp=sharing
 ### Milestone 3
 
 ## Link To Figma Structure 

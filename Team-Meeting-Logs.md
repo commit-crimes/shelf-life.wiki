@@ -94,3 +94,14 @@ Mateus and Alex discussed the current state of the new API
 > - Paul will start working on household logic.
 > - Ricardo will start his tasks shortly.
 > - Mateus was absent.
+
+## Team Meeting 13th November @ 16:10 - 16:30 ~ Scrum Master Robin
+
+### Current State:
+> - Kevin Pushed his PR and started work on end-to-end test, needs to wait on Mateus for tests.
+> - Alejandro Finished add recipe screen tests and figma, needs to do a few changes because his PR has some issues.
+> - Alex did the image fetch from API.
+> - Robin almost finished the wireframe and is working on bugfixes.
+> - Paul Almost finished multiple user feature, the bugs should be gone.
+> - Ricardo Will finish UI for scanner bottom sheet.
+> - Mateus Refactored a bunch of files and needs one more review, will start work on dark mode.

@@ -160,7 +160,7 @@ https://www.figma.com/design/05FWkNY6XZhuBZN2ADIumq/Shelf-Life?version-id=687678
 #### Team retrospective: https://docs.google.com/spreadsheets/d/1ivlbFTW85W8zXvD_dj-s67_leNVPXLAGWYiMRfEqjFI/edit?usp=sharing
 #### Personal retrospective
 - Robin Herberich: https://docs.google.com/spreadsheets/d/1cUE8q0P14f8o_9Mg5BlAr8RzbDveHA6ranlp5t2jNjw/edit?usp=sharing
-
+- Paul Louis Robert Quesnot: https://docs.google.com/spreadsheets/d/1igsWh7bbyD0e8ovUWGH0O3Gj6LJVU3S6kuX6Bjn9714/edit?usp=sharing
 #### Figma
 ### Milestone 3
 

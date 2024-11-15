@@ -166,10 +166,10 @@ https://www.figma.com/design/05FWkNY6XZhuBZN2ADIumq/Shelf-Life?version-id=687678
 - Alexandre Bourgoin : https://docs.google.com/spreadsheets/d/1I-dImHiWObqvRTRktyiA6N96wtCWN22r0kCDaNOTzI4/edit?usp=sharing
 #### Figma: https://www.figma.com/design/05FWkNY6XZhuBZN2ADIumq/Shelf-Life?version-id=2150949089645394636&node-id=0-1&node-type=canvas&t=Yd38BkrkWfjXQD6K-0
 
-Note 1 :
+### Note 1 :
 The apk of the app can be found in the release directory of the repo
 
-Note 2 :
+### Note 2 :
 For apk creation and release there is now a release_apk script on the repo that can be called by anyone (it requires adb). There is also a github workflow that can be called to create on directly on the repo.
 ### Milestone 3
 

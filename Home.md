@@ -164,6 +164,7 @@ https://www.figma.com/design/05FWkNY6XZhuBZN2ADIumq/Shelf-Life?version-id=687678
 - Ricardo Perello Mas : https://docs.google.com/spreadsheets/d/1envYQjPmWuXDBe9CTWFQjQGcPdLSkJkRU9sVcX4mRuc/edit?gid=2034886747#gid=2034886747
 - Mateus Vital Nabholz : https://docs.google.com/spreadsheets/d/10ItRUSx6Q_OGONfyiPUd_sAjbILbMtk9UZ1OMP5vzyU/edit?gid=410328911#gid=410328911
 - Alexandre Bourgoin : https://docs.google.com/spreadsheets/d/1I-dImHiWObqvRTRktyiA6N96wtCWN22r0kCDaNOTzI4/edit?usp=sharing
+- Kevin Yang Zhang: https://docs.google.com/spreadsheets/d/10ow8pWdPwhghLeBEzOgH5r2o7M2kT2r2Ui-nBlRdWC8/edit?usp=sharing
 #### Figma: https://www.figma.com/design/05FWkNY6XZhuBZN2ADIumq/Shelf-Life?version-id=2150949089645394636&node-id=0-1&node-type=canvas&t=Yd38BkrkWfjXQD6K-0
 
 ### Note 1 :

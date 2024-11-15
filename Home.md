@@ -169,7 +169,7 @@ https://www.figma.com/design/05FWkNY6XZhuBZN2ADIumq/Shelf-Life?version-id=687678
 #### Figma: https://www.figma.com/design/05FWkNY6XZhuBZN2ADIumq/Shelf-Life?version-id=2150949089645394636&node-id=0-1&node-type=canvas&t=Yd38BkrkWfjXQD6K-0
 
 ### Note 1 :
-The apk of the app can be found inside the release named M2
+The apk of the app can be found inside the release named M2, do not use the apk inside the releases folder of the repo, it contains an old version.
 
 ### Note 2 :
 For apk creation and release there is now a release_apk script on the repo that can be called by anyone (it requires adb). There is also a github workflow that can be called to create on directly on the repo.

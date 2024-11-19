@@ -78,6 +78,20 @@ Alex| Kevin | Robin
 
 </div></b>
 
+### S6
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-f774b577-7fff-cb68-fc68-9b0fe314aa0f"><div dir="ltr" style="margin-left:36pt;" align="left">
+Reviewee | Reviewer | Reviewer
+-- | -- | --
+Mateus| Kevin | Robin
+Kevin| Robin | Ricardo
+Robin| Ricardo | Alejandro
+Ricardo|  Alejandro | Paul
+Alejandro| Paul | Alex
+Paul| Alex | Mateus
+Alex| Mateus | Kevin
+
+</div></b>
+
 ## Branch Naming Convention : 
 feature/feature-name, bugfix/issue-number
 

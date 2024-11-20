@@ -105,3 +105,16 @@ Mateus and Alex discussed the current state of the new API
 > - Paul Almost finished multiple user feature, the bugs should be gone.
 > - Ricardo Will finish UI for scanner bottom sheet.
 > - Mateus Refactored a bunch of files and needs one more review, will start work on dark mode.
+
+## Team Meeting 20th November @ 16:10 - 16:30 ~ Scrum Master Kevin
+
+### Current State:
+> - Kevin add a individualFoodItem delete and going to re-structure the database
+> - Alejandro Add filters for recipe screen and overall refactor the code.
+> - Alex Create structure to generate recipes and work on offline mode.
+> - Robin Revamped email list in household creation, changes to houseHoldViewModel
+> - Paul Implementing the invitations, its pretty bad.
+> - Ricardo Fixed bugs and changed some elements in the overview corresponding the dates being displayed.
+> - Mateus Discussion on how to do the recipe query and the openAI queries.
+
+Discussed throughly the needs to householdViewModel and what to do about the offline mode.

@@ -189,5 +189,6 @@ The apk of the app can be found inside the release named M2, do not use the apk 
 For apk creation and release there is now a release_apk script on the repo that can be called by anyone (it requires adb). There is also a github workflow that can be called to create on directly on the repo.
 ### Milestone 3
 #### Personal retrospective
-- Robin Herberich:
+- Robin Herberich: https://docs.google.com/spreadsheets/d/1GkNLHjPR5Yfi7sDJRGH93UHlIvFF-L4ZnIJ7i0cyANw/edit?usp=sharing
+
 https://www.figma.com/design/05FWkNY6XZhuBZN2ADIumq/Shelf-Life?m=auto&t=7fezM6lp3yu7CYM1-6

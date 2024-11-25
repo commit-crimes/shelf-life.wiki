@@ -118,3 +118,16 @@ Mateus and Alex discussed the current state of the new API
 > - Mateus Discussion on how to do the recipe query and the openAI queries.
 
 Discussed throughly the needs to householdViewModel and what to do about the offline mode.
+
+## Team Meeting 25th November @ 11:00 - 11:30 ~ Scrum Master Mateus
+
+### Current State:
+> - Kevin: Has been trying to find ways to split household view model, started extracting foodItems related things from the household ViewModel into a separate class  
+> - Alejandro: Hasn't done anything yet, plans to extract common UI components into functions for better reuse (like the components of the AddRecipeScreen) 
+> - Alex: Still finishing the recipes ViewModel to interact with FireBase (finishing adjusting the tests), plans to start the imaging caching for offline mode 
+> - Robin: Has adjusted the APK workflow to take in the keystore so that it works when built, Plans to do the figma for the recipe execution screens 
+> - Paul: Finished the invitations for households, removed some bugs, plans to add tests for them and PR should be up by the end of the day 
+> - Ricardo: Hasn't done anything yet, plans to do the recipe execution screens  
+> - Mateus: Hasn't done anything yet, plans to fix some bugs introduced with the strings.xml refactoring and then finishing the recipe generation screens 
+
+Despite some people focusing specifically on reworking the backend, the people who are working on other things will be ready to help in case the task is more overwhelming than it seems.

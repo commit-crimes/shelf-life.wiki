@@ -204,5 +204,6 @@ For apk creation and release there is now a release_apk script on the repo that 
 ### Milestone 3
 #### Personal retrospective
 - Robin Herberich: https://docs.google.com/spreadsheets/d/1GkNLHjPR5Yfi7sDJRGH93UHlIvFF-L4ZnIJ7i0cyANw/edit?usp=sharing
+- Mateus Vital Nabholz: https://docs.google.com/spreadsheets/d/10ItRUSx6Q_OGONfyiPUd_sAjbILbMtk9UZ1OMP5vzyU/edit?gid=410328911#gid=410328911
 
 https://www.figma.com/design/05FWkNY6XZhuBZN2ADIumq/Shelf-Life?m=auto&t=7fezM6lp3yu7CYM1-6

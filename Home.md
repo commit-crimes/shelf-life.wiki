@@ -209,3 +209,5 @@ For apk creation and release there is now a release_apk script on the repo that 
 - Mateus Vital Nabholz: https://docs.google.com/spreadsheets/d/10ItRUSx6Q_OGONfyiPUd_sAjbILbMtk9UZ1OMP5vzyU/edit?gid=410328911#gid=410328911
 - Kevin Yang Zhang: https://docs.google.com/spreadsheets/d/10ow8pWdPwhghLeBEzOgH5r2o7M2kT2r2Ui-nBlRdWC8/edit?usp=sharing
 https://www.figma.com/design/05FWkNY6XZhuBZN2ADIumq/Shelf-Life?m=auto&t=7fezM6lp3yu7CYM1-6
+- Alexandre Bourgoin : https://docs.google.com/spreadsheets/d/1I-dImHiWObqvRTRktyiA6N96wtCWN22r0kCDaNOTzI4/edit?usp=sharing
+

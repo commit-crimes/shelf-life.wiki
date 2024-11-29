@@ -202,7 +202,9 @@ The apk of the app can be found inside the release named M2, do not use the apk 
 ### Note 2 :
 For apk creation and release there is now a release_apk script on the repo that can be called by anyone (it requires adb). There is also a github workflow that can be called to create on directly on the repo.
 ### Milestone 3
-#### Stand-Up Minutes: https://docs.google.com/spreadsheets/d/18lBpYIEl8rLBGrPu1dzs1yYYP7rjHV1K0nBtF2MJ3QI/edit?gid=2093936121#gid=2093936121
+#### Stand-Up Minutes: https://docs.google.com/spreadsheets/d/18lBpYIEl8rLBGrPu1dzs1yYYP7rjHV1K0nBtF2MJ3QI/edit?
+gid=2093936121#gid=2093936121
+#### Team retrospective: https://docs.google.com/spreadsheets/d/1ivlbFTW85W8zXvD_dj-s67_leNVPXLAGWYiMRfEqjFI/edit?usp=sharing
 #### Personal retrospective
 - Robin Herberich: https://docs.google.com/spreadsheets/d/1GkNLHjPR5Yfi7sDJRGH93UHlIvFF-L4ZnIJ7i0cyANw/edit?usp=sharing
 - Mateus Vital Nabholz: https://docs.google.com/spreadsheets/d/10ItRUSx6Q_OGONfyiPUd_sAjbILbMtk9UZ1OMP5vzyU/edit?gid=410328911#gid=410328911

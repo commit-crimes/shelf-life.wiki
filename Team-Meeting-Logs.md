@@ -142,3 +142,5 @@ Current State :
 > - Paul: has written the invitation model, view model and screen. Plans to implement the profile screen view model.
 > - Ricardo: Has written the food item model and the household model.
 > - Mateus: Has written the user model.
+
+This week there is a real focus on the backend as it was creating problems. We are making good steady progress towards a better architecture. 

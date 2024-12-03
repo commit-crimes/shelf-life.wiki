@@ -131,3 +131,14 @@ Discussed throughly the needs to householdViewModel and what to do about the off
 > - Mateus: Hasn't done anything yet, plans to fix some bugs introduced with the strings.xml refactoring and then finishing the recipe generation screens 
 
 Despite some people focusing specifically on reworking the backend, the people who are working on other things will be ready to help in case the task is more overwhelming than it seems.
+
+## Team Meeting 3rd December @ 14:35 - 14:50 ~ Scrum Master Paul
+
+Current State : 
+> - Kevin: 
+> - Alejandro: Alejandro is dependent on the completion of Alex's tasks and therefore has not yet contributed. Plans to do the addRecipeViewModel and individual Recipe screens.
+> - Alex: Has almost finished the RecipleViewModel and the recipe generation screen.
+> - Robin: has reimplemented the reset text feature in the search bars. Plans to push the householdCreationScreenViewModel which should be done tonight. Will also do the figma for the recipe generation screen.
+> - Paul: has written the invitation model, view model and screen. Plans to implement the profile screen view model.
+> - Ricardo: Has written the food item model and the household model.
+> - Mateus: Has written the user model.

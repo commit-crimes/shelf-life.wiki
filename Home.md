@@ -228,4 +228,4 @@ https://www.figma.com/design/05FWkNY6XZhuBZN2ADIumq/Shelf-Life?m=auto&t=7fezM6lp
 - Alexandre Bourgoin : https://docs.google.com/spreadsheets/d/1I-dImHiWObqvRTRktyiA6N96wtCWN22r0kCDaNOTzI4/edit?usp=sharing
 - Alejandro Meredith Romero:  https://docs.google.com/spreadsheets/d/1WUJ21FPM3bWt0KnjNxnqGlTeH4PIi_leDc7tCK2dfrI/edit?gid=1879341638#gid=1879341638
 - Paul Quesnot : https://docs.google.com/spreadsheets/d/1igsWh7bbyD0e8ovUWGH0O3Gj6LJVU3S6kuX6Bjn9714/edit?usp=sharing
-
+- Ricardo Perello: https://docs.google.com/spreadsheets/d/1blI5nGQE3FBnHCmM9Bb1B4_yRfbkqvd3F5XoWJ-NCIY/edit?gid=2012310627#gid=2012310627

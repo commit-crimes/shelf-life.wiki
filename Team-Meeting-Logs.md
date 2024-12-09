@@ -144,3 +144,15 @@ Current State :
 > - Mateus: Has written the user model.
 
 This week there is a real focus on the backend as it was creating problems. We are making good steady progress towards a better architecture. 
+
+## Team Meeting 9th December @ 16:00-16:25 ~ Scrum Master Alex
+Kevin- improved FoodItems, no working on uploading your own images
+Ricardo -adapting tests for hilt – try to finish by tonight. Going to work on UI for executing a recipe
+Paul- updated the flow in mainactivity-	no working on overview ViewModel
+Alejandro- fixing his gradle. Now updating recipe ViewModel with Alex
+Matteus refactored scanner. Barcodescannerviewmodel using hilt.	-work with alex on foodfacts model
+Alex- working on AI Recipe Generation screen. Working on updating ViewModels with Matteus and Alejandro.
+
+Blockers: We need to finish up the new models -> so that Robin can finish up the hilt integration -> so that main compiles -> so that we can push any new PR
+
+Team needs more meetings this week, we have a lot of work to do concerning the model architecture

@@ -155,4 +155,12 @@ This week there is a real focus on the backend as it was creating problems. We a
 
 > Blockers: We need to finish up the new models -> so that Robin can finish up the hilt integration -> so that main compiles -> so that we can push any new PR
 
+
+## Team Meeting 10th December @ 14:30 ~ Scrum Master Alex
+ - ROBIN FIXES BIG ISSUE FROM MAINACTIVITY
+> - agreed on work to be done, and discussed the current blockers. Everyone is working hard to clear hte blockers by tonight so Robin can do his big PR
+> Blockers: We need to finish up the new models -> so that Robin can finish up the hilt integration -> so that main compiles -> so that we can push any new PR
+
+
+
 Team needs more meetings this week, we have a lot of work to do concerning the model architecture

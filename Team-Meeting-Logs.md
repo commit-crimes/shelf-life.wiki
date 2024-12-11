@@ -162,5 +162,15 @@ This week there is a real focus on the backend as it was creating problems. We a
 > Blockers: We need to finish up the new models -> so that Robin can finish up the hilt integration -> so that main compiles -> so that we can push any new PR
 
 
+## Team Meeting 11th December @ 16:00 ~ Scrum Master Alex
+> - Matheus fixes barcode crash and more
+> - Alejandro - worked on review requested changes, recipeScreen viewModel
+> - Kevin - reviewed PR with Matteus, work on Spotify API
+> - Robin - fixed launch effect sign in bug, login navigation bug, food item retrieving bug
+> - Paul - fix the invitations
+> - Ricardo - Tried to fix sign in along with Robin
+> - Alex - worked on recipe generation UI workflow with steps and ViewModel
+
+
 
 Team needs more meetings this week, we have a lot of work to do concerning the model architecture

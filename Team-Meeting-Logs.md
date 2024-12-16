@@ -174,3 +174,14 @@ This week there is a real focus on the backend as it was creating problems. We a
 
 
 Team needs more meetings this week, we have a lot of work to do concerning the model architecture
+
+
+## Team Meeting 16th December @17:00 ~ Scrum Master Alejandro
+> - Mateus - he has done nothing, research for the await -> has to do it asynchronous
+> - Kevin - integrating his feature with the hilt. Mateus and Kevin are going to meet up to help each other. He has also started an end-to-end tests
+> - Robin - cleanup, renaming. ... 
+> - Paul - refactor something into the tests he made last week, he also needed to update the test to work with Mateus' changes to the household type. He has started the unit test for the ViewModels
+> - Ricardo - started to try to make UI tests. He is blocked with the Hilt. He is also making the UI for the consuming a Recipe look better
+> - Alex - he has started the android tests. He will start making to Figma
+> - Alejandro - I have been making the EditRecipeScreen. I will also add tests. 
+

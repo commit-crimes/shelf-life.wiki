@@ -185,3 +185,11 @@ Team needs more meetings this week, we have a lot of work to do concerning the m
 > - Alex - he has started the android tests. He will start making to Figma
 > - Alejandro - I have been making the EditRecipeScreen. I will also add tests. 
 
+## Team Meeting 18th December @17:00 ~ Scrum Master Alejandro
+> - Mateus - he has added the asynchronous for the firebase (using listeners). he still need to make a PR. he has also centered the permission on the camera. he has made some correction for the confirmation delete household. He has also corrected the string to long function. he will make ui tests and ViewModel tests. 
+> - Kevin - He has made a feature too be able to add your own images. he has also made tests for this feature.
+> - Robin - He has made a end-to-end test. While making the tests, he has found bugs. He will continue to make more end-to-end test
+> - Paul - He has written the tests for the view models. in that PR, there some extensions that help Mateus. he is going to start the profile screen UI test.
+> - Ricardo - He has fixed a bug that would crash the app. He has added UI test for the Invitations, sign in, easter egg, bottom navigations, selection drawer, top app bar. 
+> - Alex - he has worked on the UI generation tests. He has the made the key for the flow. 
+> - Alejandro - I have stopped making the EditRecipeScreen as there was no more time. I have started making UI tests for the recipes screen and the recipes viewmodel

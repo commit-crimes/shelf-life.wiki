@@ -256,3 +256,6 @@ For apk creation and release there is now a release_apk script on the repo that 
 - Alejandro Meredith Romero:  https://docs.google.com/spreadsheets/d/1WUJ21FPM3bWt0KnjNxnqGlTeH4PIi_leDc7tCK2dfrI/edit?gid=1879341638#gid=1879341638
 - Paul Quesnot : https://docs.google.com/spreadsheets/d/1igsWh7bbyD0e8ovUWGH0O3Gj6LJVU3S6kuX6Bjn9714/edit?usp=sharing
 - Ricardo Perello: https://docs.google.com/spreadsheets/d/1blI5nGQE3FBnHCmM9Bb1B4_yRfbkqvd3F5XoWJ-NCIY/edit?gid=2012310627#gid=2012310627
+
+Note 1 :
+The apk of the app can be found inside the release named M2, do not use the apk inside the releases folder of the repo, it contains an old version.
